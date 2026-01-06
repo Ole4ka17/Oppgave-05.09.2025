@@ -1,0 +1,103 @@
+/* Generelt */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header og meny */
+header {
+    background-color: #a292e8;
+    color: rgb(66, 0, 57);
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+
+/* Hover-effekt på lenker */
+nav a:hover,
+a:hover {
+    color: yellow;
+}
+
+/* Main-innhold */
+main {
+    padding: 20px;
+}
+
+/* Tema-bilde på forsiden */
+.tema-bilde {
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+}
+
+.tema-bilde img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* Om meg-side */
+.profil {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.profilbilde {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profil-tekst {
+    max-width: 400px;
+}
+
+/* Galleri */
+.galleri {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;          /* mellomrom mellom elementene */
+    justify-content: center;
+}
+
+.galleri-element {
+    text-align: center;
+}
+
+/* Alle bilder i galleriet får lik størrelse */
+.galleri-bilde {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;  /* beskjærer bildet så det fyller rammen */
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: #f0f0f0;  /* bakgrunnsfarge på footer */
+    border-top: 2px solid #ccc; /* kantlinje på footer */
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
